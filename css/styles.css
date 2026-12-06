@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0b0f17;
+  color: #f4f6f9;
+  padding: 24px;
+}
+.encabezado {
+  max-width: 1000px;
+  margin: 0 auto 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  border-bottom: 2px solid #00ff41;
+  padding-bottom: 12px;
+}
+.encabezado h1 {
+  color: #00ff41;
+}
+.encabezado input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #232d3f;
+  background-color: #131a26;
+  color: #f4f6f9;
+}
+.grid {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 16px;
+}
+.tarjeta {
+  background-color: #131a26;
+  border: 1px solid #232d3f;
+  border-radius: 10px;
+  padding: 14px;
+  text-align: center;
+}
+.tarjeta:hover {
+  border-color: #33ffff;
+}
+.tarjeta img {
+  width: 100px;
+  height: 100px;
+}
+.tarjeta h2 {
+  font-size: 1.1rem;
+  text-transform: capitalize;
+  margin: 8px 0;
+}
+.tarjeta span {
+  display: inline-block;
+  font-size: 0.8rem;
+  color: #33ffff;
+  border: 1px solid #33ffff;
+  padding: 2px 10px;
+  border-radius: 12px;
+  text-transform: capitalize;
+}
