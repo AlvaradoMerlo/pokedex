@@ -2,17 +2,6 @@
 import react from '@vitejs/plugin-react'
 
 export default defineConfig({
-  base: './',
+  base: '/pokedex/',
   plugins: [react()],
-  build: {
-    outDir: 'dist',
-    assetsDir: '.',
-    rollupOptions: {
-      output: {
-        entryFileNames: 'app.js',
-        chunkFileNames: 'app.js',
-        assetFileNames: 'estilo.[ext]'
-      }
-    }
-  }
 })
