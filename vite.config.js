@@ -2,6 +2,17 @@
 import react from '@vitejs/plugin-react'
 
 export default defineConfig({
-  plugins: [react()],
   base: './',
+  plugins: [react()],
+  build: {
+    outDir: 'dist',
+    assetsDir: '',
+    rollupOptions: {
+      output: {
+        entryFileNames: 'app.js',
+        chunkFileNames: 'app.js',
+        assetFileNames: 'estilo.[ext]'
+      }
+    }
+  }
 })
