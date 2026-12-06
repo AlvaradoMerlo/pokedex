@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [react()],
   build: {
     outDir: 'dist',
-    assetsDir: '',
+    assetsDir: '.',
     rollupOptions: {
       output: {
         entryFileNames: 'app.js',
